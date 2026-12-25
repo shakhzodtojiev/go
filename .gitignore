@@ -23,3 +23,11 @@ go.work.sum
 
 # env file
 .env
+
+# Program built by `go build` (named after the module path's last part)
+/go
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
