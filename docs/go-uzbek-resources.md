@@ -54,4 +54,4 @@ The names in italics are sections of Gopher.uz.
 2. *Tuzilmalar va Interfeyslar* and *Xatoliklar*: structs, methods, interfaces and error handling.
 3. *Concurrency* is what Go is best known for: goroutines, channels and `select`. Take your time with it.
 4. *Testlash*, *Modullar va Paketlar* and *Standart Kutubxona*: tests, packages and the standard library.
-5. After each topic, write a small example in this repo and check it with `go test`.
+5. After each topic, write a small example in `examples/` and check it with `go test ./...`.

@@ -137,11 +137,19 @@ go/
 ├── .gitignore
 ├── main.go                     # Go code (snake_case)
 ├── main_test.go                # tests for main.go
+├── examples/                   # small programs, each with a main.go and a main_test.go
+│   ├── domaintoip/
+│   ├── ipnetworks/
+│   ├── iptodomain/
+│   ├── stringmethods/
+│   └── tcpecho/
 └── docs/
     ├── about-go.md             # what Go is
     ├── file-naming.md          # this document (kebab-case)
     └── go-uzbek-resources.md   # Go learning resources in Uzbek
 ```
+
+Each example has its own folder, because a folder can hold only one Go package, and a package only one `main` function.
 
 ## Sources
 
